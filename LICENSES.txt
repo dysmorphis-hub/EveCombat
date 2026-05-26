@@ -1,0 +1,101 @@
+EVE Combat AI - Third Party Licenses
+=====================================
+
+This mod includes or depends on the following third-party components:
+
+
+1. llama.cpp
+------------
+License: MIT
+Copyright (c) 2023-2026 The ggml-org authors
+https://github.com/ggml-org/llama.cpp
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+2. Qwen3 (Language Model)
+--------------------------
+License: Apache License 2.0
+Copyright (c) Alibaba Cloud / Qwen Team
+https://huggingface.co/Qwen/Qwen3-1.7B
+
+Licensed under the Apache License, Version 2.0. You may obtain a copy at:
+http://www.apache.org/licenses/LICENSE-2.0
+
+
+3. FastAPI
+----------
+License: MIT
+Copyright (c) Sebastian Ramirez
+https://github.com/tiangolo/fastapi
+
+
+4. sfse_http (SFSE Plugin)
+--------------------------
+License: GPL-3.0-or-later WITH Modding Exception
+Uses CommonLibSF (https://github.com/libxse/CommonLibSF)
+Source code available at: https://github.com/dysmorphis-hub/sfse_http
+
+
+5. Python 3.11.9
+-----------------
+License: PSF License Version 2
+Copyright (c) 2001-2024 Python Software Foundation. All rights reserved.
+https://www.python.org/psf-2/
+
+
+6. Python Packages
+-------------------
+FastAPI (MIT) - Copyright Sebastian Ramirez
+uvicorn (BSD-3-Clause) - Copyright Encode
+httpx (BSD-3-Clause) - Copyright Encode
+pydantic (MIT) - Copyright Samuel Colvin
+watchdog (Apache 2.0) - Copyright Yesudeep Mangalapilly
+PyYAML (MIT) - Copyright Kirill Simonov
+
+
+7. NVIDIA CUDA Runtime Components
+-----------------------------------
+This software redistributes NVIDIA CUDA Toolkit runtime components
+(cublas64, cublasLt64, cudart64) per Section 2.6 of the NVIDIA CUDA
+Toolkit End User License Agreement.
+https://docs.nvidia.com/cuda/eula/index.html
+
+
+8. Vulkan Backend (AMD GPU Support)
+-------------------------------------
+The Vulkan backend for llama.cpp uses the Vulkan API.
+Vulkan is a trademark of the Khronos Group Inc.
+https://www.vulkan.org/
+The Vulkan runtime is provided by the user's GPU driver (not bundled).
+
+
+REQUIRED DEPENDENCIES (not bundled - install separately):
+=========================================================
+
+9. Starfield Script Extender (SFSE) v0.2.20
+    https://www.nexusmods.com/starfield/mods/106
+
+10. Cassiopeia Papyrus Extender v7.3
+    https://www.nexusmods.com/starfield/mods/10896
+
+11. Address Library for SFSE Plugins (for game v1.16.242)
+    https://www.nexusmods.com/starfield/mods/3256
+
+Starfield game version required: 1.16.242
